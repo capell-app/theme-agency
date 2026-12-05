@@ -7,6 +7,7 @@ use Capell\Core\Models\Page;
 use Capell\Core\Models\Site;
 use Capell\FoundationTheme\Actions\InstallFoundationThemeDemoAction;
 use Capell\FoundationTheme\Data\ThemeDemoInstallData;
+use Capell\Tests\Support\Concerns\UsesIsolatedMigrationDatabase;
 use Capell\ThemeAgency\Actions\InstallAgencyThemeDemoAction;
 use Capell\ThemeBusiness\Actions\InstallBusinessThemeDemoAction;
 use Capell\UrlManager\Models\RedirectRule;
@@ -14,6 +15,8 @@ use Capell\UrlManager\Providers\UrlManagerServiceProvider;
 use Illuminate\Database\DatabaseTransactionsManager;
 use Illuminate\Database\Migrations\Migrator;
 use Illuminate\Support\Facades\DB;
+
+uses(UsesIsolatedMigrationDatabase::class);
 
 it('installs agency after earlier theme demos and safely revisits its paths', function (): void {
     expect(DB::connection()->getDatabaseName())->toBe(':memory:')
