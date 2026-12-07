@@ -8,7 +8,7 @@ Theme Agency provides a Blade presentation for curated portfolios, creator profi
 
 - **Price and availability:** Not yet listed on the Capell Marketplace; price and availability are published with the listing.
 - **Licence:** Published with the Marketplace listing.
-- **Requires:** `PHP ^8.4`, `capell-app/core ^1.0.79`, `capell-app/theme-foundation ^1.0`, `capell-app/frontend ^1.0.79`.
+- **Requires:** `PHP ^8.4`, `capell-app/core ^1.0.87`, `capell-app/theme-foundation ^1.0`, `capell-app/frontend ^1.0.79`.
 - **Install:** `composer require capell-app/theme-agency`.
 
 Use Preview Theme Agency on existing content before Apply Theme Agency, which changes the selected site's public design; reapply its previous theme to restore that selection. Shared Theme Studio settings saves can affect public pages. For fictional demo content, name a disposable target with --sites and review --url and --languages; unscoped setup refuses existing sites, scoped repeats preserve site configuration unless --force deliberately replaces its theme, enabled state, requested site translations and domains, while demo pages, widgets and demo layouts are rewritten on scoped repeats.
@@ -31,7 +31,7 @@ Use Preview Theme Agency on existing content before Apply Theme Agency, which ch
 
 ## Limits And Pitfalls
 
-- Install the required Capell packages at the versions in `composer.json`: `capell-app/core ^1.0.79`, `capell-app/theme-foundation ^1.0`, `capell-app/frontend ^1.0.79`.
+- Install the required Capell packages at the versions in `composer.json`: `capell-app/core ^1.0.87`, `capell-app/theme-foundation ^1.0`, `capell-app/frontend ^1.0.79`.
 - Keep public Blade and cached HTML free of authoring markers, model IDs, permissions, signed editor URLs, and lazy database queries.
 - Custom write integrations must preserve invalidation for `theme-agency` cache tags.
 
